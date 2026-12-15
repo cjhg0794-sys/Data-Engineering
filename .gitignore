@@ -1,0 +1,56 @@
+# ====================================================================================
+# DE Lab · .gitignore del repositorio que se comparte con el estudiante
+# ====================================================================================
+
+# --- 1) Archivos de datos: NUNCA al repositorio -----------------------------------------
+# Los datos se descargan desde su fuente oficial; la guía (página «Datos y descargas») dice de dónde.
+data/
+datos/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.xlsm
+*.parquet
+*.avro
+*.orc
+*.ndjson
+*.jsonl
+*.gz
+*.zip
+*.tar
+*.7z
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+
+# --- 2) Secretos: NUNCA al repositorio --------------------------------------------------
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+
+# --- 3) Material del evaluador y fuentes: CONTIENEN CLAVES DE RESPUESTA ------------------
+# Si el estudiante tiene acceso a este repositorio, estas carpetas NO deben subirse:
+#   solo_evaluador/  -> evaluador.html (rúbricas, respuestas, soluciones)
+#   fuente/          -> el generador y TODO el contenido, incluido el lado del evaluador
+# Guárdalas en un repositorio PRIVADO aparte (o solo en tu computador). Lo que se comparte
+# con el estudiante es estudiante.html + README.md.
+
+# --- 4) Resultados que exporta el evaluador al corregir ---------------------------------
+de-lab-resultados*.json
+
+# --- 5) Sistema y editor ----------------------------------------------------------------
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.ipynb_checkpoints/
+# Archivos de ejecución de una extensión de VS Code (no son parte del programa)
+.github/modernize/

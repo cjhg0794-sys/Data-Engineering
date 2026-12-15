@@ -1,0 +1,23 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ListarSoloEsteBucket",
+      "Effect": "Allow",
+      "Action": ["s3:ListBucket", "s3:GetBucketLocation"],
+      "Resource": "arn:aws:s3:::TU-BUCKET"
+    },
+    {
+      "Sid": "LeerYEscribirLasCapas",
+      "Effect": "Allow",
+      "Action": ["s3:GetObject", "s3:PutObject"],
+      "Resource": [
+        "arn:aws:s3:::TU-BUCKET/raw/*",
+        "arn:aws:s3:::TU-BUCKET/curated/*",
+        "arn:aws:s3:::TU-BUCKET/quarantine/*",
+        "arn:aws:s3:::TU-BUCKET/mart/*",
+        "arn:aws:s3:::TU-BUCKET/reports/*"
+      ]
+    }
+  ]
+}
